@@ -25,3 +25,6 @@ Para os que não usa o Lagofast, basta baixar e extrair os arquivos na pasta rai
 
 <h3>𝙋𝙖𝙧𝙖 𝙙𝙚𝙨𝙞𝙣𝙨𝙩𝙖𝙡𝙖𝙧</h3>
 Caso queira remover, basta apagar os arquivos da pasta do jogo.
+#
+<h3>Caso queira incentivar o projeto fazendo uma doação: </h3>
+https://picpay.me/jhonnylf <br>Pix: 1cf68cb7-c2ad-4e0d-a34d-3712688dcb90
